@@ -1,0 +1,9 @@
+2026-12-03 09:36:57,832 - INFO - Starting order ORD-101 (price=1000.00, discount=10%).
+2026-12-03 09:36:57,832 - DEBUG - Order ORD-101 details: discount=100.00, discounted_price=900.00, gst=162.00.
+2026-12-03 09:36:57,832 - INFO - Order ORD-101 completed successfully. Final total: 1062.00.
+2026-12-03 09:36:57,832 - INFO - Starting order ORD-102 (price=2000.00, discount=60%).
+2026-12-03 09:36:57,832 - WARNING - Order ORD-102 has a high discount (60%). Manager review recommended.
+2026-12-03 09:36:57,832 - DEBUG - Order ORD-102 details: discount=1200.00, discounted_price=800.00, gst=144.00.
+2026-12-03 09:36:57,832 - INFO - Order ORD-102 completed successfully. Final total: 944.00.
+2026-12-03 09:36:57,832 - INFO - Starting order ORD-103 (price=-500.00, discount=10%).
+2026-12-03 09:36:57,832 - ERROR - Order ORD-103 failed due to invalid input: Price cannot be negative.
